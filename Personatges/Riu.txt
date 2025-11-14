@@ -1,2 +1,4 @@
 Nom: Riu
 Element: Gel
+
+Història:va estar estudiant amb els mags del Castell, i es va especialitzar en al màgia de gel.
